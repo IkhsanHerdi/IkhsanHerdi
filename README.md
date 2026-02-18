@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [Bank Marketing Campaign – Term Deposit Prediction (Portugal Bank)](https://github.com/IkhsanHerdi/Bank-Marketing-Campaign-Portugal-Bank-)
 
-- 👨‍💻 All of my projects are available at [github.com/IkhsanHerdi](github.com/IkhsanHerdi)
+- 👨‍💻 All of my projects are available at [github.com/IkhsanHerdi]
 
 - 💬 Ask me about **Python, SQL, Tableu, PowerBI, Looker Studio**
 
